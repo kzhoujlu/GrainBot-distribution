@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "release_tag": "2026.12.15.post1",
+  "type": "application",
+  "files": {
+    "application.json": "b06d250dce1ccd3c354e1f68f50e214115e60e698a9116ca5226b20d518d42ac",
+    "application.sig": "3ba228a5ea3ebc942dff7f3b34f3aa44296e5ba46747b4ee16ee680e97c1636b"
+  },
+  "assets": [
+    {
+      "role": "maintenance",
+      "name": "grainbot_maintenance-2026.12.15.post1-py3-none-any.whl",
+      "bytes": 90342,
+      "sha256": "54eaf2f5a620d6d42f3cce4039c2ef90cee21fe07ed674d403bfa8c1c6f28a29",
+      "download_url": "https://github.com/kzhoujlu/GrainBot-distribution/releases/download/2026.12.15.post1/grainbot_maintenance-2026.12.15.post1-py3-none-any.whl",
+      "namespace": "grainbot_maintenance"
+    },
+    {
+      "role": "backend",
+      "name": "grainbot_studio_app-2026.12.15.post1-py3-none-any.whl",
+      "bytes": 282915,
+      "sha256": "797961a033df75bc382627f40ccde3730238a28c31ed5cd81f86f5bb00f05589",
+      "download_url": "https://github.com/kzhoujlu/GrainBot-distribution/releases/download/2026.12.15.post1/grainbot_studio_app-2026.12.15.post1-py3-none-any.whl",
+      "namespace": "grainbot_studio"
+    },
+    {
+      "role": "matmorph",
+      "name": "matmorph-2026.12.15.post1-py3-none-any.whl",
+      "bytes": 206630,
+      "sha256": "f47c6f343a65c493edc1dea9a1662e47bc1c10c0705c8b58fb5debbc8aea6fe4",
+      "download_url": "https://github.com/kzhoujlu/GrainBot-distribution/releases/download/2026.12.15.post1/matmorph-2026.12.15.post1-py3-none-any.whl",
+      "namespace": "matmorph"
+    },
+    {
+      "role": "frontend",
+      "name": "grainbot_frontend-2026.12.15.post1.zip",
+      "bytes": 1280290,
+      "sha256": "ba7bb6f07845dbbc042ba2a6fbc9420976248ceeb53ef4d1ed4a0a110c696de8",
+      "download_url": "https://github.com/kzhoujlu/GrainBot-distribution/releases/download/2026.12.15.post1/grainbot_frontend-2026.12.15.post1.zip"
+    }
+  ]
+}
