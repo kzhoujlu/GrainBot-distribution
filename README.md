@@ -4,13 +4,11 @@
 
 [Windows x64 单个 EXE 安装器（installer12，约 1.4 MB）](https://github.com/kzhoujlu/GrainBot-distribution/releases/download/2026.10.27.installer12/GrainBot-Setup-Windows-x64-2026.10.27.installer12.exe)
 
-当前应用为 [2026.10.27.post2](https://github.com/kzhoujlu/GrainBot-distribution/releases/tag/2026.10.27.post2)，启动中心版本继续为 0.2.16.1。本版修正 GrainBot UNet 推理：BatchNorm 使用当前图像统计量，关闭随机 Dropout。模型权重、输入预处理、侵蚀核和次数、后续测量流程保持不变。
+当前应用为 [2026.12.15.post1](https://github.com/kzhoujlu/GrainBot-distribution/releases/tag/2026.12.15.post1)，仅包含前后端、MatMorph 与维护组件纯代码发行包（模型与数据集资源见 [GrainBot-resources](https://github.com/kzhoujlu/GrainBot-resources)）。本版已支持 `lfp-microsam-v2-gran`（`2026.12.15.resources7`）、工作台与标注画布重构、边界拓扑图提取与数据训练导出修复。
 
-已有用户：在启动中心“版本与更新 → 应用软件”检查更新，更新完成后重启 Studio，再用相同图像重新分析。旧结果不会自动重算。上一版 [2026.10.27.post1](https://github.com/kzhoujlu/GrainBot-distribution/releases/tag/2026.10.27.post1) 完整保留，已验证应用升级与回滚均保留测试账号。
+已有用户：在启动中心“版本与更新 → 应用软件”检查更新，更新完成后重启 Studio。上一版 [2026.10.27.post2](https://github.com/kzhoujlu/GrainBot-distribution/releases/tag/2026.10.27.post2) 完整保留，支持随时回滚。
 
-安装器 installer12 仍可安装，其初始应用为 post1；新安装用户安装后可通过上述入口更新至本版。选择原安装目录和相同 CPU/CUDA 配置可保留原有数据。此次没有重发安装器或上传便携 ZIP。
-
-前端复用 post1 构建产物，本次未重新编译；维护核心 0.2.16 原样复用。应用 Release 仅三个 wheel 和一个前端 ZIP，清单和签名保存在 Git。四个文件均已验证可匿名下载，SHA256 一致。实际晶界效果由用户检查，不以区域数量增加作为准确性结论。
+安装器 installer12 仍可安装；新安装用户安装后可通过上述入口更新至本版。选择原安装目录和相同 CPU/CUDA 配置可保留原有数据。此次仅发布三个 wheel（`grainbot_maintenance`、`grainbot_studio_app`、`matmorph`）和一个前端 ZIP，未重发安装器或内嵌模型权重。
 
 ## 推荐模型
 
